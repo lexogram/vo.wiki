@@ -8,6 +8,7 @@
     - Transcription
     - Subtitles
 - When a new folder is added, run a script to update the pre-defined HTML pages, so that these don't need to be recreated for each request
+- The content delivery page will simply seek its content from a given folder, and then follow hard-coded relative paths to the content
 
 ### Site structure
 - Home page, with site description in multiple languages
@@ -18,4 +19,7 @@
 # Database
 ### Words
 
-### 
+### Users
+
+### Notes
+
