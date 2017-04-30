@@ -17,9 +17,12 @@
 - Content delivery page: video, transcription, help column
 
 # Database
-### Words
+A Neo4j graph database, to track the relationships between words and users, and how the interact. 
 
-### Users
+### Words
+The Words section of the database is shared with the [Graded Writing](https://github.com/lexogram/graded-writing) project.
+
+### [Users](https://github.com/lexogram/vo/wiki/Database---users)
 
 ### Notes
 
